@@ -1,0 +1,152 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Моє портфоліо</title>
+
+    <!-- Підключення шрифтів Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Unbounded:wght@600;700&display=swap" rel="stylesheet">
+
+    <!-- Підключення CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Шапка сайту -->
+    <header>
+        <a href="#hero" class="logo">Portfolio</a>
+
+        <nav>
+            <ul>
+                <li><a href="#hero">Головна</a></li>
+                <li><a href="#works">Мої роботи</a></li>
+                <li><a href="#contact">Контакти</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Головний блок -->
+    <section id="hero">
+        <h1>Привіт! Я <span class="accent">студент</span></h1>
+
+        <p>
+            Я вивчаю веброзробку та створюю власні проєкти
+            за допомогою HTML і CSS.
+        </p>
+
+        <a href="#works" class="btn btn-primary">Переглянути роботи</a>
+
+        <figure>
+            <img src="images/project-1.png" alt="Приклад моєї роботи">
+        </figure>
+    </section>
+
+    <!-- Про мене -->
+    <section id="about">
+        <h2>Про мене</h2>
+
+        <div class="about-text">
+            <p>
+                Я студент 2 курсу спеціальності «Видавництво та поліграфія».
+                Цікавлюся вебдизайном, типографікою та створенням зручних інтерфейсів,
+                які добре виглядають і на комп’ютері, і на смартфоні.
+            </p>
+        </div>
+
+        <div class="about-skills">
+            <h3>Мої навички</h3>
+            <ul>
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>Flexbox та Grid</li>
+                <li>Адаптивна верстка</li>
+                <li>Figma</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Мої проєкти -->
+    <section id="works">
+        <h2>Мої роботи</h2>
+
+         <article>
+            <span class="category-badge">Вебдизайн</span>
+
+            <figure>
+                <div class="card-image">
+                    <img src="images/project-2.png" alt="Прев’ю проєкту Project-1: сторінка HTML Tutorial">
+                </div>
+                <figcaption>Project-1</figcaption>
+            </figure>
+
+            <h3>Project-1</h3>
+            <p>Мій перший навчальний вебпроєкт.</p>
+
+            <a href="#" class="btn-card">Переглянути кейс <span class="arrow">→</span></a>
+        </article>
+
+        <article>
+            <span class="category-badge">Програмування</span>
+
+            <figure>
+                <div class="card-image">
+                    <img src="images/project-1.png" alt="Прев’ю проєкту Project-2: сторінка Lorem Ipsum">
+                </div>
+                <figcaption>Project-2</figcaption>
+            </figure>
+
+            <h3>Project-2</h3>
+            <p>Навчальний проєкт із прикладами програмування.</p>
+
+            <a href="#" class="btn-card">Переглянути кейс <span class="arrow">→</span></a>
+        </article>
+
+        <article>
+            <span class="category-badge">Верстка</span>
+
+            <figure>
+                <div class="card-image">
+                    <img src="images/project-3.png" alt="Прев’ю проєкту Project-3: стаття Computer programming">
+                </div>
+                <figcaption>Project-3</figcaption>
+            </figure>
+
+            <h3>Project-3</h3>
+            <p>Приклад сторінки з вікіпедії</p>
+
+            <a href="#" class="btn-card">Переглянути кейс <span class="arrow">→</span></a>
+        </article>
+    </section>
+
+    <!-- Форма зворотного зв'язку -->
+    <section id="contact">
+        <h2>Зв'язатися зі мною</h2>
+
+        <form>
+            <label for="name">Ваше ім'я</label>
+            <input type="text" id="name" name="name" placeholder="Введіть ім'я">
+
+            <label for="email">Електронна пошта</label>
+            <input type="email" id="email" name="email" placeholder="Введіть email">
+
+            <label for="message">Повідомлення</label>
+            <textarea id="message" name="message" rows="5" placeholder="Ваше повідомлення"></textarea>
+
+            <button type="submit" class="btn btn-primary">Надіслати</button>
+        </form>
+    </section>
+
+    <!-- Підвал сайту -->
+    <footer>
+        <p>© 2026 Моє портфоліо. Усі права захищені.</p>
+    </footer>
+
+</body>
+</html>
