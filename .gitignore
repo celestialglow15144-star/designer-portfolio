@@ -1,0 +1,13 @@
+# Системні файли macOS
+.DS_Store
+
+# Системні файли Windows
+Thumbs.db
+desktop.ini
+
+# Налаштування редактора VS Code
+.vscode/
+
+# Тимчасові файли
+*.tmp
+*.log
